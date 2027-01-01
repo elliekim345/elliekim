@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ha Yul (Ellie) Kim</title>
-<meta name="description" content="Ha Yul (Ellie) Kim is a high school senior in New Jersey who competes in debate, teaches it to younger students, wrote a county-reviewed voter guide for first-time voters, and wrote a picture book series about seeing the other side.">
+<meta name="description" content="Ha Yul (Ellie) Kim is a high school senior in New Jersey who competes in debate, teaches it to younger students, wrote a county-reviewed voter guide for first-time voters, created a free civics card game, and wrote a picture book series about seeing the other side.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%239C1450'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-size='28' text-anchor='middle' fill='%23FFF6FA'%3EEK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,6 +90,17 @@
   .pages img { width: 100%; border-radius: 6px; border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(156,20,80,.10); }
   .pages figcaption { font-size: 12.5px; }
   .pages figure { margin: 0; }
+  .sheets { list-style: none; padding: 0; margin: 22px 0 8px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; max-width: none; }
+  .sheets li { margin: 0; }
+  .sheets figure { margin: 0; }
+  .sheets img { width: 100%; border-radius: 6px; border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(156,20,80,.10); }
+  .sheets figcaption { font-size: 12.5px; }
+  .wait { display: grid; grid-template-columns: 2.1fr 1fr 1fr; gap: 16px; margin: 22px 0; align-items: start; }
+  .wait figure { margin: 0; }
+  .wait img { width: 100%; display: block; border-radius: 6px; border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(156,20,80,.10); }
+  .wait figcaption { font-size: 12.5px; }
+  .levels { list-style: none; padding: 0; margin: 4px 0 20px; display: flex; flex-wrap: wrap; gap: 8px; max-width: none; }
+  .levels li { margin: 0; padding: 7px 14px; border-radius: 999px; background: var(--blush); color: var(--pink-deep); font-size: 14px; font-weight: 600; }
   .side.narrow { grid-template-columns: 1.6fr 1fr; }
   .stack { display: grid; gap: 14px; }
   .covers { list-style: none; padding: 0; margin: 20px 0 6px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; max-width: none; }
@@ -116,7 +127,10 @@
     .certs { grid-template-columns: 1fr 1fr; }
     .pages { grid-template-columns: 1fr 1fr; }
     .covers { grid-template-columns: 1fr 1fr; }
+    .sheets { grid-template-columns: 1fr 1fr; }
     .side.narrow { grid-template-columns: 1fr; }
+    .wait { grid-template-columns: 1fr 1fr; }
+    .wait .stack { grid-column: 1 / -1; }
     h2 { font-size: 27px; }
     .kv { grid-template-columns: 1fr; gap: 2px 0; }
   }
@@ -150,7 +164,8 @@
       <p class="meta">Senior, Northern Valley Regional High School at Old Tappan, New Jersey. Class of 2027. Applying to study political science and public policy.</p>
       <div class="cta">
         <a class="btn" href="records/before-you-vote.pdf">Read the voter guide</a>
-        <a class="btn" href="https://bcyouthassembly.org" target="_blank" rel="noopener">Visit BCYA</a>
+        <a class="btn" href="https://bcyouthassembly.org/whose-job/" target="_blank" rel="noopener">Play Whose Job Is It?</a>
+        <a class="btn ghost" href="https://bcyouthassembly.org" target="_blank" rel="noopener">Visit BCYA</a>
         <a class="btn ghost" href="#contact">Contact</a>
       </div>
     </div>
@@ -167,7 +182,7 @@
 <div class="stats">
   <div class="wrap">
     <div class="stat"><div class="n">300 copies</div><div class="l">of my voter guide, donated to 10 libraries and the County Clerk</div></div>
-    <div class="stat"><div class="n">40+ students</div><div class="l">in the library debate program I started</div></div>
+    <div class="stat"><div class="n">46 students</div><div class="l">in the library debate program I started</div></div>
     <div class="stat"><div class="n">John Locke Prize</div><div class="l">Very High Commendation, Politics, 2026</div></div>
     <div class="stat"><div class="n">National Merit</div><div class="l">Semifinalist, 2027 program</div></div>
   </div>
@@ -210,10 +225,10 @@
 
   <section id="teaching">
     <h2>Teaching</h2>
-    <p class="lead">Since grade 9 I have taught debate and public speaking to younger students in several separate programs: one I founded, one I coach as a volunteer, two nonprofits, and two paid coaching jobs. Most of the students I teach would never have found debate on their own.</p>
+    <p class="lead">Since grade 9 I have taught younger students, mostly in debate and public speaking, in several separate programs: one I founded, one I coach as a volunteer, three nonprofits, and two paid coaching jobs. Most of the students I teach would never have found debate on their own.</p>
 
     <h3>Speech and Debate Library Summer Program, founder and instructor</h3>
-    <p class="when">Summers after grades 9, 10, and 11; more than 40 students</p>
+    <p class="when">Summers after grades 9, 10, and 11; 46 students</p>
     <p>The summer after grade 9, I asked the Old Tappan Library whether I could teach a free public speaking and debate class there. Our public middle schools have debate teams, but the students who get good at it usually have outside coaching that costs money, and I wanted a version that any middle schooler could walk into for free. The library said yes. I wrote the curriculum myself, one track for beginners and one for intermediate students, and I recruited students through partnerships with four local middle schools.</p>
     <p>Each summer runs four weeks, with two one-hour classes a week. Students learn to build an argument, to find evidence, to give a speech without reading it, and, by the last week, to debate a classmate in front of the group. The program has had a waitlist every year. In the second summer I booked a larger room and trained two teaching assistants so that I could take more students. In the third summer I did the opposite and made the class smaller on purpose, because I had learned that the students who improved most were the ones who got individual feedback on every speech.</p>
 
@@ -238,6 +253,18 @@
         <figcaption>Taking mentee questions on the Women in Debate Instagram, 2026.</figcaption>
       </figure>
     </div>
+
+    <h3>Walk Alongside, Program Coordinator and Lead Instructor</h3>
+    <p class="when">Summers 2025 and 2026; worksheet series, fall 2026</p>
+    <p>Walk Alongside is a free tutoring and mentorship program run by students. For two summers I designed monthly reading, writing, and literacy lessons for underserved elementary students and taught them individually every week.</p>
+    <p>Our team has since made 112 free worksheets in English and math for kindergarten through grade 3, so that a child can practice even without a tutor. With the answer key, the full set is 129 pages. Anyone may copy and share them. Fourteen public libraries in five New Jersey counties have accepted the set, and eight had received their copies by the end of December 2026. The pictures in the series are by Cara Ko, who also illustrated my picture books.</p>
+    <ul class="sheets">
+      <li><figure><a href="images/worksheet-rhyme-time.jpg"><img src="images/worksheet-rhyme-time.jpg" alt="Walk Alongside worksheet, Rhyme time: circle the picture that rhymes, illustrated by Cara Ko" loading="lazy"></a><figcaption>Kindergarten: rhyming words</figcaption></figure></li>
+      <li><figure><a href="images/worksheet-what-time-is-it.jpg"><img src="images/worksheet-what-time-is-it.jpg" alt="Walk Alongside worksheet, What time is it: read nine clocks" loading="lazy"></a><figcaption>Grade 1: telling time</figcaption></figure></li>
+      <li><figure><a href="images/worksheet-corner-store.jpg"><img src="images/worksheet-corner-store.jpg" alt="Walk Alongside worksheet, Cara’s corner store: money word problems, illustrated by Cara Ko" loading="lazy"></a><figcaption>Grade 2: money</figcaption></figure></li>
+      <li><figure><a href="images/worksheet-garden-surprise.jpg"><img src="images/worksheet-garden-surprise.jpg" alt="Walk Alongside worksheet, The Garden Surprise: a short story with questions" loading="lazy"></a><figcaption>Grade 2: reading a story</figcaption></figure></li>
+      <li><figure><a href="images/worksheet-name-the-fraction.jpg"><img src="images/worksheet-name-the-fraction.jpg" alt="Walk Alongside worksheet, Name the fraction: write the fraction that is shaded" loading="lazy"></a><figcaption>Grade 3: fractions</figcaption></figure></li>
+    </ul>
 
     <h3>Acclive Academy and Bergen Debate Club, speech and debate coach</h3>
     <p class="when">Paid positions; grades 9 to 12 and grades 11 to 12</p>
@@ -268,18 +295,28 @@
       <li><figure><img src="images/before-you-vote-page-7.jpg" alt="Page 7 of Before You Vote: ways to get involved before turning 18" loading="lazy"><figcaption>Page 7: getting involved before 18</figcaption></figure></li>
     </ul>
 
+    <h3><em>Whose Job Is It?</em>, a free card game about local government</h3>
+    <p class="when"><a href="https://bcyouthassembly.org/whose-job/" target="_blank" rel="noopener">Bergen County Youth Assembly</a>; created by me; sources checked December 2026</p>
+    <p>One page of <em>Before You Vote</em> explains how local, county, state, and federal government divide their work. This game lets students try it. It has twenty everyday situations, from a snow day to a first job, and for each one you pick every level of government that is involved.</p>
+    <ul class="levels" aria-label="The five choices in the game">
+      <li>Town</li><li>School board</li><li>Bergen County</li><li>State of New Jersey</li><li>Federal government</li>
+    </ul>
+    <p>Each card ends with the official websites to use next, so a student who wants something fixed knows which office to contact. The game is nonpartisan: it explains who is responsible for a rule, not whether the rule is good or bad. It is free and works on a phone.</p>
+    <a class="btn" href="https://bcyouthassembly.org/whose-job/" target="_blank" rel="noopener">Play Whose Job Is It?</a>
+
     <h3>Bergen County Board of Elections, intern and poll worker</h3>
     <p class="when">Intern, spring 2026; paid poll worker, November 2025 election and June 2026 primary</p>
     <p>I trained through the Board’s high school poll worker program and worked Election Day in November 2025 and again at the June 2026 primary. I signed in registered voters, checked their records, and showed first-time voters how to use the voting machines. Over spring break of grade 11 I came back as an unpaid intern for a week. I processed hundreds of mail-in ballots, including the individual signature checks that decide whether a ballot counts, sorted ballots for counting, packed mail-in ballots for residents, and organized the poll worker records before Election Day. Nothing I have read about elections taught me as much as a week of checking signatures.</p>
 
     <h3><a href="https://bcyouthassembly.org" target="_blank" rel="noopener">Bergen County Youth Assembly</a>, co-founder</h3>
     <p class="when">Vice Chair and Director of Civic Engagement; active since November 2025, formally established July 11, 2026</p>
-    <p>Six of us, from six different Bergen County high schools, started the Youth Assembly in November 2025 so that students would have an organized way to work with county government. Each founder leads one project; mine is civic engagement, which is where <em>Before You Vote</em> came from. I am the group’s contact with the county election offices. On August 31, 2026, I presented our civic engagement work at our meeting with the Office of the Bergen County Executive, and on September 21, 2026, all six founders signed a letter to Congressman Josh Gottheimer proposing a Youth Advisory Council for New Jersey’s 5th Congressional District.</p>
+    <p>Six of us, from six different Bergen County high schools, started the Youth Assembly in November 2025 so that students would have an organized way to work with county government. Each founder leads one project; mine is civic engagement, which is where <em>Before You Vote</em> and <em>Whose Job Is It?</em> came from. I am the group’s contact with the county election offices. On August 31, 2026, I presented our civic engagement work at our meeting with the Office of the Bergen County Executive, and on September 21, 2026, all six founders signed a letter to Congressman Josh Gottheimer proposing a Youth Advisory Council for New Jersey’s 5th Congressional District.</p>
     <a class="btn ghost" href="https://bcyouthassembly.org" target="_blank" rel="noopener">Visit bcyouthassembly.org</a>
 
     <h3>League of Women Voters, intern and committee member</h3>
     <p class="when">Grades 11 and 12; NJ Youth Committee and Government Committee</p>
     <p>The mayor of my town connected me to the League, and the League offered me an internship and seats on two committees. On the Government Committee I sit with adult members and help decide which bills in the New Jersey Legislature the League will support. On the Youth Committee I attend monthly meetings and attended the in-person Youth Convening. I have represented the League at the NJ Institute for Social Justice Youth Power Summit and co-hosted a voter information table at Camp Voterville, a community civic engagement event.</p>
+    <p>On December 3, 2026, I went to the New Jersey State House with the League for the NJ Counts Coalition Lobby Day, in support of the Everyone Counts in New Jersey Act, a bill to prepare the state for the 2030 census. I was scheduled for one meeting. After coalition leaders heard my pitch, they asked me to stay for the rest of the morning’s meetings. I gave the Youth Assembly’s written statement of support to Assemblywoman Verlina Reynolds-Jackson, the bill’s primary sponsor, and to the offices of two other legislators. The Assembly passed the bill 55 to 20 on December 17, 2026, and it now goes to the Senate.</p>
 
     <h3>NJ Youth Voices Project, co-founder</h3>
     <p class="when">Started August 2026, with guidance from the League of Women Voters of New Jersey</p>
@@ -316,7 +353,7 @@
 
     <h3><em>The Other Side</em>, a picture book series</h3>
     <p class="when">2026; seven books, all published; illustrated by Cara Ko</p>
-    <p>After three summers of teaching beginners at the library, I noticed that the hardest thing to teach was not speaking; it was listening to a view you do not share without deciding in advance that it is wrong. So I turned the beginner lessons from my library program into a series of seven picture books for elementary school readers. In each book a character runs into someone who sees the same situation differently, hears them out, and changes their mind when they learn something new. The series is illustrated by Cara Ko, a fellow high school student. All seven books are now published on Amazon, and I am donating sets to six public libraries: Old Tappan, Harrington Park, Ridgefield Park, Leonia, Palisades Park, and Englewood.</p>
+    <p>After three summers of teaching beginners at the library, I noticed that the hardest thing to teach was not speaking; it was listening to a view you do not share without deciding in advance that it is wrong. So I turned the beginner lessons from my library program into a series of seven picture books for elementary school readers. In each book a character runs into someone who sees the same situation differently, hears them out, and changes their mind when they learn something new. The series is illustrated by Cara Ko, a fellow high school student. All seven books are now published on Amazon, and I donated sets to six public libraries: Old Tappan, Harrington Park, Ridgefield Park, Leonia, Palisades Park, and Englewood.</p>
     <ul class="covers">
       <li><figure><a href="https://a.co/d/08vH377O" target="_blank" rel="noopener"><img src="images/other-side-lunchroom.jpg" alt="Cover of The Other Side of the Lunchroom, written by Ellie Kim and illustrated by Cara Ko" loading="lazy"></a><figcaption><em>The Other Side of the Lunchroom</em><br><a href="https://a.co/d/08vH377O" target="_blank" rel="noopener">On Amazon</a></figcaption></figure></li>
       <li><figure><a href="https://a.co/d/06LGuINt" target="_blank" rel="noopener"><img src="images/other-side-fair.jpg" alt="Cover of The Other Side of Fair, written by Ellie Kim and illustrated by Cara Ko" loading="lazy"></a><figcaption><em>The Other Side of Fair</em><br><a href="https://a.co/d/06LGuINt" target="_blank" rel="noopener">On Amazon</a></figcaption></figure></li>
@@ -363,13 +400,34 @@
       <a class="btn ghost" href="https://mo-ri.glide.page" target="_blank" rel="noopener">Open Mo Ri</a>
     </div>
 
+    <h3>YGLE (Young Global Leaders of the East), Director of Policy and Advocacy</h3>
+    <p class="when"><em>The Wait</em>, a student documentary and health access project, 2026</p>
+    <p><em>The Wait</em> is about Korean immigrants who put off seeing a doctor, often because of language. I did background research for the film and helped plan and hand out the two things our team made for patients to use right away.</p>
+    <ul>
+      <li><strong>The flyers</strong> list seven places and programs for free or lower-cost screenings, medical care, and dental care, in Korean and English: who qualifies, what it costs, and which number to call. We posted them where Korean elders shop, eat, and gather in Palisades Park, Leonia, and Fort Lee.</li>
+      <li><strong>The card</strong> says “I need a Korean interpreter” on its cover. Until an interpreter comes, a patient can point to her symptoms, where it hurts, and how strong the pain is. A registered nurse and a dentist reviewed the content, and we have donated 300 cards in New Jersey and New York.</li>
+    </ul>
+    <div class="wait">
+      <div class="stack">
+        <figure><a href="images/the-wait-card-side-1.jpg"><img src="images/the-wait-card-side-1.jpg" alt="The Wait patient card, side one: I need a Korean interpreter, reasons for the visit, where it hurts, pain level, and symptoms, in English and Korean" loading="lazy"></a></figure>
+        <figure><a href="images/the-wait-card-side-2.jpg"><img src="images/the-wait-card-side-2.jpg" alt="The Wait patient card, side two: dental visit, helpful phrases, and a note asking staff to arrange a qualified interpreter" loading="lazy"></a><figcaption>Both sides of the folding card.</figcaption></figure>
+      </div>
+      <figure><a href="images/the-wait-flyer-health.jpg"><img src="images/the-wait-flyer-health.jpg" alt="Korean and English flyer listing health screening and support services in Bergen County" loading="lazy"></a><figcaption>Health screenings and support.</figcaption></figure>
+      <figure><a href="images/the-wait-flyer-dental.jpg"><img src="images/the-wait-flyer-dental.jpg" alt="Korean and English flyer listing lower-cost dental care services" loading="lazy"></a><figcaption>Dental care.</figcaption></figure>
+    </div>
+    <p>A card cannot replace an interpreter, so the next step is policy. A teammate and I are writing a brief for New Jersey lawmakers on why a right to a free interpreter that already exists in federal rules so often goes unused. For it, we called 26 hospitals, clinics, and medical and dental offices in Bergen County to ask what a patient who speaks only Korean would be told.</p>
+    <div class="cta">
+      <a class="btn" href="https://www.youtube.com/watch?v=8lQXujgL2L8" target="_blank" rel="noopener">Watch The Wait</a>
+      <a class="btn ghost" href="files/the-wait-flyers.pdf" target="_blank" rel="noopener">Print the flyers</a>
+      <a class="btn ghost" href="files/the-wait-card.pdf" target="_blank" rel="noopener">Print the card</a>
+    </div>
+
     <h3>Other commitments</h3>
     <ul>
       <li>CDHW (Clothing Donations to Help Kids in the World), Operations Director since grade 9: I run the logistics for clothing drives that serve pediatric patients in New Jersey hospitals, including a standardized sizing system I developed, package preparation, and hospital deliveries, and I led an effort to extend the service to foster care facilities.</li>
       <li>LiNK (Liberty in North Korea) North Jersey Rescue Team, Director of Advocacy and Fundraising since grade 9: I lead fundraising campaigns for refugee rescue operations and run outreach that teaches peers and families about North Korean human rights.</li>
       <li>Technology Student Association, President in grade 11, elected by the members: I tracked the chapter’s nine team projects for the state conference and managed the dues that fund the trip. I compete in Extemporaneous Speech and placed 5th at the 2025 National TSA Conference.</li>
       <li>Peer Mentor, grades 10 to 12: I lead orientation for my own group of seven or more freshmen each year and run monthly seminars on study skills, time management, and adjusting to high school. I also teach three mental-health and mindset lessons a year to sixth graders through Heroes and Cool Kids.</li>
-      <li>Walk Alongside, Program Coordinator and Lead Instructor, summers 2025 and 2026: I designed monthly reading, writing, and literacy curricula for underserved elementary students and gave weekly individual instruction.</li>
       <li>Chodae Community Church, every Sunday since grade 9, my longest continuous commitment: I help teach first and second graders, lead parts of Sunday worship for the high school ministry, and play flute in the Sanctus Orchestra.</li>
     </ul>
   </section>
@@ -382,7 +440,7 @@
       <li><a href="records/tsa-nationals-2025-extemporaneous-speech.pdf">Technology Student Association National Conference, 5th place in Extemporaneous Speech, 2025</a></li>
       <li><a href="records/deca-icdc-2025-business-services-marketing.pdf">DECA International Career Development Conference, international finalist, Business Services Marketing, 2025</a></li>
       <li>DECA New Jersey State Career Development Conference, 2nd overall, 2026</li>
-      <li>Presidential 1776 Civics Award, National Semifinalist</li>
+      <li>Presidential 1776 Award in civics, Regional Semifinalist, 2026</li>
       <li>National Merit Scholarship Program, Semifinalist, 2027 program</li>
       <li>Princeton Classic, Lincoln-Douglas, top 8 of 85, 2024</li>
       <li>Global Citizens Open Innovation SDGs Challenge, Champion, 2024</li>
@@ -404,6 +462,7 @@
       <dt>Email</dt><dd><a href="mailto:elliekim345@gmail.com">elliekim345@gmail.com</a></dd>
       <dt>Location</dt><dd>Bergen County, New Jersey</dd>
       <dt>Voter guide</dt><dd><a href="records/before-you-vote.pdf"><em>Before You Vote</em> (PDF)</a></dd>
+      <dt>Civics game</dt><dd><a href="https://bcyouthassembly.org/whose-job/" target="_blank" rel="noopener"><em>Whose Job Is It?</em></a></dd>
       <dt>The Other Side</dt><dd><a href="https://a.co/d/08vH377O" target="_blank" rel="noopener"><em>The Other Side of the Lunchroom</em> on Amazon</a></dd>
       <dt>Mo Soop</dt><dd><a href="https://mo-soop.glide.page">mo-soop.glide.page</a></dd>
       <dt>Mo Ri</dt><dd><a href="https://mo-ri.glide.page">mo-ri.glide.page</a></dd>
@@ -413,7 +472,7 @@
   </section>
 
 </main>
-<footer><div>© 2026 Ha Yul (Ellie) Kim</div></footer>
+<footer><div>© 2027 Ha Yul (Ellie) Kim</div></footer>
 
 <script>
   const navLinks = [...document.querySelectorAll('nav.top a[href^="#"]')];
